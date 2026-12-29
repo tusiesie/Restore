@@ -4,6 +4,7 @@
     "@emotion/styled": "^11.14.1",
     "@fontsource/roboto": "^6.0.0",
     "@mui/icons-material": "^9.6.0",
-    "@mui/material": "^9.6.0"
+    "@mui/material": "^9.6.0",
+    "react-toastify": "^11.2.0"
   }
 }
